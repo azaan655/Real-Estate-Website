@@ -6,12 +6,14 @@ interface PageTransitionContextType {
   transitionTo: (to: string, label?: string) => void;
   isTransitioning: boolean;
   curtainLabel: string | null;
+  ready?: boolean;
 }
 
 const PageTransitionContext = createContext<PageTransitionContextType>({
   transitionTo: () => {},
   isTransitioning: false,
   curtainLabel: null,
+  ready: true,
 });
 
 export const usePageTransition = () => useContext(PageTransitionContext);
@@ -88,7 +90,7 @@ export const PageTransitionProvider: React.FC<{ children: React.ReactNode }> = (
   };
 
   return (
-    <PageTransitionContext.Provider value={{ transitionTo, isTransitioning, curtainLabel }}>
+    <PageTransitionContext.Provider value={{ transitionTo, isTransitioning, curtainLabel, ready: !isTransitioning }}>
       {children}
       {/* Luxury Curtain Transition Overlay */}
       <div
@@ -103,7 +105,7 @@ export const PageTransitionProvider: React.FC<{ children: React.ReactNode }> = (
             </span>
           ) : (
             <span className="font-sans text-xs tracking-[0.25em] text-white/50 uppercase">
-              VESTA
+              DREAAMZARROW HOMES
             </span>
           )}
         </div>

@@ -30,7 +30,7 @@ export const Rent: React.FC = () => {
   const allConfig = getRentPageConfig('all');
 
   useEffect(() => {
-    document.title = 'Rentals in Hyderabad | VESTA';
+    document.title = 'Rentals in Hyderabad | Dreaamzarrow Homes';
   }, []);
 
   // Sync state to URL search parameters

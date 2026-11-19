@@ -83,7 +83,7 @@ export const Privacy: React.FC = () => {
       title: 'Contact Privacy Concierge',
       content: [
         `If you have inquiries regarding this Privacy Policy, wish to exercise data rights, or desire to discuss our security protocols, please contact our Data Protection Officer directly:`,
-        `Email: privacy@vesta.example (or ${CONTACT_EMAIL}) \u00B7 Address: ${ADDRESS_LINES.join(', ')}.`,
+        `Email: privacy@dreaamzarrow.com (or ${CONTACT_EMAIL}) \u00B7 Address: ${ADDRESS_LINES.join(', ')}.`,
       ],
     },
   ];

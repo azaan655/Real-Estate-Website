@@ -11,20 +11,20 @@ export const ScrollManager: React.FC = () => {
       const slug = pathname.replace('/buy/', '').split('?')[0];
       const cfg = getBuyPageConfig(slug);
       if (cfg) {
-        document.title = `${cfg.label} | VESTA`;
+        document.title = `${cfg.label} | Dreaamzarrow Homes`;
       } else {
-        document.title = 'VESTA | Luxury Real Estate';
+        document.title = 'Dreaamzarrow Homes | Luxury Real Estate';
       }
     } else if (pathname === '/buy') {
-      document.title = 'Buy Luxury Real Estate in Hyderabad | VESTA';
+      document.title = 'Buy Luxury Real Estate in Hyderabad | Dreaamzarrow Homes';
     } else if (pathname === '/services') {
-      document.title = 'Services | VESTA';
+      document.title = 'Services | Dreaamzarrow Homes';
     } else if (pathname === '/faqs') {
-      document.title = "FAQ's | VESTA";
+      document.title = "FAQ's | Dreaamzarrow Homes";
     } else if (pathname === '/') {
-      document.title = 'VESTA | Luxury Real Estate in Hyderabad';
+      document.title = 'Dreaamzarrow Homes | Premium Real Estate in Hyderabad';
     } else {
-      document.title = 'VESTA | Luxury Real Estate';
+      document.title = 'Dreaamzarrow Homes | Premium Real Estate';
     }
 
     // 2. Handle scroll position

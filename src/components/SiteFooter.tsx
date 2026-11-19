@@ -5,7 +5,9 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { TransitionLink } from './PageTransition';
 import {
   BRAND_NAME,
+  SHORT_BRAND_NAME,
   ADDRESS_LINES,
+  MAPS_LINK,
   PHONES,
   EMAILS,
   OFFICE_HOURS,
@@ -175,7 +177,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({ overlap = false }) => {
         <div
           className="absolute left-1/2 -translate-x-1/2 bottom-[-2vw] font-serif text-[18vw] leading-none text-[#F4EFE6] opacity-[0.03] select-none tracking-widest pointer-events-none"
         >
-          {BRAND_NAME}
+          {SHORT_BRAND_NAME.toUpperCase()}
         </div>
       </div>
 
@@ -185,9 +187,14 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({ overlap = false }) => {
           {/* (1) Brand Column */}
           <div className="site-footer-col space-y-5">
             <div className="flex items-center gap-3">
-              <span className="font-serif text-3xl sm:text-4xl tracking-wider text-[#F4EFE6]">
-                {BRAND_NAME}
-              </span>
+              <img
+                src="/logo.png"
+                alt="Dreaamzarrow Homes"
+                className="h-9 w-auto object-contain"
+                width="154"
+                height="36"
+              />
+              <span className="sr-only">{BRAND_NAME}</span>
               <span className="inline-block w-8 h-[1px] bg-[#D4AF6A]" />
             </div>
             <p className="max-w-[320px] text-[14px] leading-relaxed text-[rgba(244,239,230,0.62)]">
@@ -201,7 +208,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({ overlap = false }) => {
                   href={item.href}
                   target="_blank"
                   rel="noreferrer"
-                  aria-label={`Follow VESTA on ${item.name}`}
+                  aria-label={`Follow ${BRAND_NAME} on ${item.name}`}
                   className="w-11 h-11 rounded-full border border-[rgba(244,239,230,0.14)] bg-white/[0.02] flex items-center justify-center text-[rgba(244,239,230,0.7)] hover:text-[#D4AF6A] hover:border-[#D4AF6A] transition-all duration-300 hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF6A]"
                 >
                   {renderSocialIcon(item.name)}
@@ -272,11 +279,18 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({ overlap = false }) => {
             <div className="flex items-start gap-3 text-[14px] leading-relaxed">
               <MapPin size={16} className="text-[#D4AF6A] shrink-0 mt-1" />
               <div>
-                {ADDRESS_LINES.map((line, idx) => (
-                  <p key={idx} className="text-[rgba(244,239,230,0.78)]">
-                    {line}
-                  </p>
-                ))}
+                <a
+                  href={MAPS_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#D4AF6A] transition-colors"
+                >
+                  {ADDRESS_LINES.map((line, idx) => (
+                    <p key={idx} className="text-[rgba(244,239,230,0.78)] hover:text-[#D4AF6A]">
+                      {line}
+                    </p>
+                  ))}
+                </a>
               </div>
             </div>
 

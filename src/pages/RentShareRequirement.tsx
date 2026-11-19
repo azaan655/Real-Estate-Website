@@ -64,7 +64,7 @@ export const RentShareRequirement: React.FC = () => {
   const { isTransitioning } = usePageTransition();
 
   useEffect(() => {
-    document.title = 'Share Your Requirement | VESTA';
+    document.title = 'Share Your Requirement | Dreaamzarrow Homes';
   }, []);
 
   // Theme configuration for this teal-themed page
@@ -191,7 +191,7 @@ export const RentShareRequirement: React.FC = () => {
 
     setIsSubmitting(true);
 
-    const ref = 'REQ-' + Math.floor(100000 + Math.random() * 900000);
+    const ref = 'REQ-' + Math.floor(1e5 + Math.random() * 9e5);
     setReferenceId(ref);
 
     const submissionPayload = {
@@ -245,7 +245,7 @@ export const RentShareRequirement: React.FC = () => {
 
   const handleWhatsAppChat = () => {
     const text = encodeURIComponent(
-      `Hello VESTA, I have submitted a rental requirement brief (${referenceId}) for a ${
+      `Hello Dreaamzarrow Homes, I have submitted a rental requirement brief (${referenceId}) for a ${
         isCommercialOrOffice ? propertyType : `${bhk} BHK ${propertyType}`
       } in ${selectedLocalities.join(', ')} (Budget: ${RUPEE}${formatInr(minBudget)} - ${RUPEE}${formatInr(maxBudget)}). Please connect me with a leasing advisor.`
     );
@@ -614,7 +614,7 @@ export const RentShareRequirement: React.FC = () => {
                               <input
                                 type="range"
                                 min={5000}
-                                max={200000}
+                                max={2 * 1e5}
                                 step={1000}
                                 value={maxBudget}
                                 onChange={(e) => {

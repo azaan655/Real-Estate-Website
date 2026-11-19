@@ -56,7 +56,7 @@ export const RentCollection: React.FC = () => {
 
   // Manage dynamic document title
   useEffect(() => {
-    document.title = `${config.label} | VESTA`;
+    document.title = `${config.label} | Dreaamzarrow Homes`;
   }, [config.label]);
 
   // Set Theme CSS Variables on mount, cleanup on unmount

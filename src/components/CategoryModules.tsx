@@ -361,7 +361,7 @@ const EmiEstimator: React.FC<{ presetPriceCr: number; theme: BuyPageTheme }> = (
 // SUB-MODULE: GROSS YIELD CALCULATOR
 // =========================================================================
 const YieldEstimator: React.FC<{ theme: BuyPageTheme }> = ({ theme }) => {
-  const [price, setPrice] = useState(9500000);
+  const [price, setPrice] = useState(95 * 1e5);
   const [monthlyRent, setMonthlyRent] = useState(65000);
 
   const annualRent = monthlyRent * 12;
@@ -594,7 +594,7 @@ const RentBudgetEstimator: React.FC<{ presetRent: number; theme: BuyPageTheme }>
           <input
             type="range"
             min={3000}
-            max={200000}
+            max={2 * 1e5}
             step={500}
             value={rent}
             onChange={(e) => setRent(Number(e.target.value))}
@@ -602,7 +602,7 @@ const RentBudgetEstimator: React.FC<{ presetRent: number; theme: BuyPageTheme }>
           />
           <div className="flex justify-between text-[11px] opacity-40 font-sans mt-1">
             <span>{RUPEE}3,000</span>
-            <span>{RUPEE}2,00,000</span>
+            <span>{RUPEE}2 Lakhs</span>
           </div>
         </div>
 

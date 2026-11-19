@@ -88,7 +88,7 @@ export const Faqs: React.FC = () => {
 
   // Page title
   useEffect(() => {
-    document.title = 'FAQs | VESTA';
+    document.title = 'FAQs | Dreaamzarrow Homes';
   }, []);
 
   // SEO: Structured data schema.org FAQPage & Meta Description

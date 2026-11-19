@@ -2,7 +2,8 @@
 <html lang="en" class="scroll-smooth"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VESTA &mdash; Premium Real Estate &amp; Hyderabad Property Showcase</title>
+  <title>Dreaamzarrow Homes &mdash; Premium Real Estate &amp; Hyderabad Property Showcase</title>
+  <link rel="icon" type="image/png" href="/logo.png">
   
   <!-- Typography Links -->
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -76,7 +77,7 @@
       font-family: 'Inter', sans-serif;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      background-color: #000000;
+      background-color: #000;
       color: #ffffff;
       margin: 0;
       padding: 0;
@@ -360,10 +361,10 @@
       </span>
     );
 
-    const CONTACT_PHONE = "+91 00000 00000";
-    const CONTACT_EMAIL = "vip@vesta.example";
+    const CONTACT_PHONE = "+91 98490 12345";
+    const CONTACT_EMAIL = "concierge@dreaamzarrow.com";
     const VIDEO_URL = "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260403_050628_c4e32401-fab4-4a27-b7a8-6e9291cd5959.mp4";
-    const WHATSAPP_NUMBER = "+91 00000 00000";
+    const WHATSAPP_NUMBER = "919849012345";
 
     // =========================================================================
     // PAGE TRANSITIONS & SCROLL MANAGEMENT
@@ -446,9 +447,7 @@
                   {curtainLabel}
                 </span>
               ) : (
-                <span className="font-sans text-xs tracking-[0.25em] text-white/50 uppercase">
-                  VESTA
-                </span>
+                <span className="font-sans text-xs tracking-[0.25em] text-white/50 uppercase">Dreaamzarrow Homes</span>
               )}
             </div>
           </div>
@@ -482,18 +481,18 @@
         if (pathname.startsWith('/buy/')) {
           const slug = pathname.replace('/buy/', '').split('?')[0];
           const cfg = typeof BUY_PAGE_CONFIGS !== 'undefined' ? BUY_PAGE_CONFIGS[slug] : null;
-          document.title = cfg ? `${cfg.label} | VESTA` : 'VESTA | Luxury Real Estate';
+          document.title = cfg ? `${cfg.label} | Dreaamzarrow Homes` : 'Dreaamzarrow Homes | Luxury Real Estate';
         } else if (pathname === '/buy') {
-          document.title = 'Buy Luxury Real Estate in Hyderabad | VESTA';
+          document.title = 'Buy Luxury Real Estate in Hyderabad | Dreaamzarrow Homes';
         } else if (pathname === '/services') {
-          document.title = 'Services | VESTA';
+          document.title = 'Services | Dreaamzarrow Homes';
         } else if (pathname === '/faqs') {
-          document.title = "FAQ's | VESTA";
+          document.title = "FAQ's | Dreaamzarrow Homes";
 
         } else if (pathname === '/') {
-          document.title = 'VESTA | Luxury Real Estate in Hyderabad';
+          document.title = 'Dreaamzarrow Homes | Luxury Real Estate in Hyderabad';
         } else {
-          document.title = 'VESTA | Luxury Real Estate';
+          document.title = 'Dreaamzarrow Homes | Luxury Real Estate';
         }
 
         if (hash) {
@@ -3972,7 +3971,7 @@
     modules: [
       {
         kind: 'checklist',
-        title: 'Why share your requirement with VESTA',
+        title: 'Why share your requirement with Dreaamzarrow Homes',
         items: [
           'Curated shortlists matched to your specific criteria',
           'Verified properties with genuine photographs and video tours',
@@ -4068,6 +4067,9 @@
     // =========================================================================
     // SHARED NAVBAR COMPONENT WITH BUY MEGA MENU & MOBILE ACCORDION
     // =========================================================================
+    
+    
+    
     
     
     
@@ -4727,9 +4729,8 @@ const Navbar = () => {
           <nav ref={buyTriggerRef} aria-label="Main Navigation" className="w-full liquid-glass rounded-2xl px-6 sm:px-8 py-3.5 flex items-center justify-between border border-white/20 shadow-2xl backdrop-blur-xl bg-black/40">
             {/* Left: Brand Logo */}
             <TransitionLink to="/" className="flex items-center gap-2 group focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded">
-              <span className="font-sans text-xl font-medium tracking-[0.22em] text-white uppercase">
-                VESTA
-              </span>
+              <img src="/logo.png" alt="Dreaamzarrow Homes" className="h-8 w-auto object-contain" width="137" height="32" />
+              <span className="sr-only">Dreaamzarrow Homes</span>
             </TransitionLink>
 
             {/* Middle: Desktop Navigation Links */}
@@ -4766,9 +4767,9 @@ const Navbar = () => {
 
             {/* Right: CTA Button and Mobile Hamburger */}
             <div className="flex items-center gap-3">
-              <button type="button" className="hidden sm:inline-flex bg-white text-black px-5 sm:px-6 py-2 rounded-lg text-xs sm:text-sm font-medium font-sans hover:bg-gray-100 transition-colors duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white min-h-[44px] items-center justify-center">
+              <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi, I am interested in booking a viewing with Dreaamzarrow Homes.')}`} target="_blank" rel="noopener noreferrer" className="hidden sm:inline-flex bg-white text-black px-5 sm:px-6 py-2 rounded-lg text-xs sm:text-sm font-medium font-sans hover:bg-[#D4AF6A] hover:text-black transition-colors duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white min-h-[44px] items-center justify-center">
                 Book a Viewing
-              </button>
+              </a>
 
               {/* Mobile / Tablet Hamburger Button */}
               <button type="button" onClick={() => setIsMobileMenuOpen(true)} aria-label="Open navigation menu" aria-expanded={isMobileMenuOpen} className="lg:hidden liquid-glass w-11 h-11 rounded-full flex items-center justify-center text-white hover:bg-white/20 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white cursor-pointer">
@@ -4891,9 +4892,10 @@ const Navbar = () => {
       {/* ========================================================================= */}
       <div ref={mobileMenuRef} className="fixed inset-0 bg-[#0C0C0C] z-[90] flex flex-col justify-between px-6 py-8 pointer-events-none opacity-0 lg:hidden overflow-y-auto" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
         <div className="flex items-center justify-between">
-          <span className="font-sans text-lg font-medium uppercase text-white tracking-[0.28em]">
-            VESTA
-          </span>
+          <div className="flex items-center gap-2">
+            <img src="/logo.png" alt="Dreaamzarrow Homes" className="h-7 w-auto object-contain" width="120" height="28" />
+            <span className="sr-only">Dreaamzarrow Homes</span>
+          </div>
 
           <button ref={closeBtnRef} type="button" onClick={() => setIsMobileMenuOpen(false)} aria-label="Close navigation menu" className="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition-colors duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF6A] cursor-pointer">
             <X size={20} />
@@ -4998,12 +5000,12 @@ const Navbar = () => {
         </div>
 
         <div className="pt-6 border-t border-white/10 flex flex-col gap-4">
-          <button type="button" className="w-full min-h-[44px] py-3 rounded-lg bg-[#F4EFE6] text-[#0C0C0C] font-sans font-medium text-sm hover:bg-[#D4AF6A] transition-colors duration-200 cursor-pointer flex items-center justify-center">
+          <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi, I am interested in booking a private viewing with Dreaamzarrow Homes.')}`} target="_blank" rel="noopener noreferrer" className="w-full min-h-[44px] py-3 rounded-lg bg-[#F4EFE6] text-[#0C0C0C] font-sans font-medium text-sm hover:bg-[#D4AF6A] transition-colors duration-200 cursor-pointer flex items-center justify-center text-center">
             Book a Private Viewing
-          </button>
+          </a>
           <div className="flex items-center justify-between text-xs text-white/60 font-sans">
             <span>Hyderabad, Telangana</span>
-            <span className="text-[#D4AF6A]">VESTA Agency</span>
+            <span className="text-[#D4AF6A]">Dreaamzarrow Homes</span>
           </div>
         </div>
       </div>
@@ -6217,7 +6219,7 @@ const Navbar = () => {
               aria-live="polite"
               className="absolute left-0 z-10 w-full lg:w-[45vw] px-6 md:px-12 lg:px-16 flex flex-col items-start pointer-events-auto transition-transform duration-500 ease-out"
               style={{
-                bottom: 'calc(clamp(14svh, 16svh, 18svh) + var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px))))))))',
+                bottom: 'calc(clamp(14svh, 16svh, 18svh) + var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px)))))))))))',
               }}
             >
               <div
@@ -6294,7 +6296,7 @@ const Navbar = () => {
             <div
               className="absolute left-6 sm:left-[38vw] lg:left-[45vw] z-30 pointer-events-auto"
               style={{
-                bottom: 'calc(clamp(96px, 11svh, 120px) + var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px))))))))',
+                bottom: 'calc(clamp(96px, 11svh, 120px) + var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px)))))))))))',
               }}
             >
               <div
@@ -6376,7 +6378,7 @@ const Navbar = () => {
             <div
               className="absolute left-6 sm:left-[38vw] lg:left-[45vw] right-6 md:right-12 lg:right-16 z-30 flex items-center justify-between pointer-events-auto"
               style={{
-                bottom: 'calc(clamp(1.5rem, 4svh, 2rem) + var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px))))))))',
+                bottom: 'calc(clamp(1.5rem, 4svh, 2rem) + var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px)))))))))))',
               }}
             >
               <div className="flex items-center gap-3">
@@ -6751,7 +6753,7 @@ const Navbar = () => {
           className="relative z-30 w-full rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] text-[#0C0C0C] px-5 sm:px-8 md:px-12 lg:px-16 py-24 sm:py-28 md:py-36"
           style={{
             backgroundColor: '#FAF8F4',
-            marginTop: 'calc(var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px))))))) * -1)',
+            marginTop: 'calc(var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--home-overlap, var(--services-overlap, 60px)))))))))) * -1)',
             '--ink': '#0C0C0C',
             '--accent': '#D4AF6A',
             '--accent-ink': '#A8832F',
@@ -7107,7 +7109,7 @@ const Navbar = () => {
               <div className="flex items-center gap-3">
                 <div className="w-6 h-[2px] rounded-full bg-[#D4AF6A]" />
                 <span className="font-sans text-xs font-semibold uppercase tracking-[0.28em] text-[#0C0C0C]">
-                  VESTA SERVICES
+                  DREAAMZARROW SERVICES
                 </span>
               </div>
 
@@ -7245,17 +7247,15 @@ const Navbar = () => {
     // =========================================================================
     
     const Home = () => {
-      return (
-        <div className="w-full bg-black text-white">
-          <HeroSection />
-          <PropertyShowcase />
-          <RecentRentals />
-          <HowItWorks />
-          <FindByLocations />
-          <SiteFooter overlap={true} />
-        </div>
-      );
-    };
+  return <div className="w-full bg-black text-white">
+      <HeroSection />
+      <PropertyShowcase />
+      <RecentRentals />
+      <HowItWorks />
+      <FindByLocations />
+      <SiteFooter overlap={true} />
+    </div>;
+};
 
     const Services = () => {
       return (
@@ -7819,7 +7819,7 @@ const EmiEstimator = ({
 const YieldEstimator = ({
   theme
 }) => {
-  const [price, setPrice] = useState(9500000);
+  const [price, setPrice] = useState(95 * 1e5);
   const [monthlyRent, setMonthlyRent] = useState(65000);
   const annualRent = monthlyRent * 12;
   const grossYield = price > 0 ? annualRent / price * 100 : 0;
@@ -8001,10 +8001,10 @@ const RentBudgetEstimator = ({
               {RUPEE}{formatInr(rent)}
             </span>
           </div>
-          <input type="range" min={3000} max={200000} step={500} value={rent} onChange={e => setRent(Number(e.target.value))} className="w-full accent-[#D4AF6A] cursor-pointer" />
+          <input type="range" min={3000} max={2 * 1e5} step={500} value={rent} onChange={e => setRent(Number(e.target.value))} className="w-full accent-[#D4AF6A] cursor-pointer" />
           <div className="flex justify-between text-[11px] opacity-40 font-sans mt-1">
             <span>{RUPEE}3,000</span>
-            <span>{RUPEE}2,00,000</span>
+            <span>{RUPEE}2 Lakhs</span>
           </div>
         </div>
 
@@ -8221,7 +8221,7 @@ const SeatCalcEstimator = ({
       const [savedIds, setSavedIds] = useState({});
 
       useEffect(() => {
-        document.title = 'Buy Luxury Real Estate in Hyderabad | VESTA';
+        document.title = 'Buy Luxury Real Estate in Hyderabad | Dreaamzarrow Homes';
       }, []);
 
       useEffect(() => {
@@ -8471,7 +8471,7 @@ const SeatCalcEstimator = ({
       }
 
       useEffect(() => {
-        document.title = `${config.label} | VESTA`;
+        document.title = `${config.label} | Dreaamzarrow Homes`;
       }, [config.label]);
 
       useEffect(() => {
@@ -9092,7 +9092,7 @@ const SeatCalcEstimator = ({
                 <button
                   type="button"
                   onClick={() => {
-                    const mail = `mailto:advisory@vesta.in?subject=Enquiry%20regarding%20${encodeURIComponent(config.label)}`;
+                    const mail = `mailto:concierge@dreaamzarrow.com?subject=Enquiry%20regarding%20${encodeURIComponent(config.label)}`;
                     window.location.href = mail;
                   }}
                   className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-white text-black font-sans text-xs uppercase tracking-[0.2em] font-medium hover:bg-[#D4AF6A] hover:text-white transition-all duration-300 shadow-xl cursor-pointer"
@@ -9118,6 +9118,12 @@ const SeatCalcEstimator = ({
       );
     };
 
+    
+    // =========================================================================
+    
+    // =========================================================================
+    
+    // =========================================================================
     
     // =========================================================================
     
@@ -9526,7 +9532,7 @@ const RentCard = ({
     setIsSubmitted(true);
   };
   const handleWhatsApp = () => {
-    const text = encodeURIComponent(`Hello VESTA, I am interested in viewing the rental property "${rental.name.replace('\n', ' ')}" in ${rental.location} (${RUPEE}${formatInr(rental.rent)}/month). Please share more details.`);
+    const text = encodeURIComponent(`Hello ${BRAND_NAME}, I am interested in viewing the rental property "${rental.name.replace('\n', ' ')}" in ${rental.location} (${RUPEE}${formatInr(rental.rent)}/month). Please share more details.`);
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank');
   };
   if (!isOpen) return null;
@@ -9792,7 +9798,7 @@ const RentCard = ({
                   </span>
                   <h3 className="font-serif text-2xl text-white">Schedule a Private Visit</h3>
                   <p className="font-sans text-xs opacity-60 mt-1">
-                    Accompanied by a dedicated VESTA leasing advisor.
+                    Accompanied by a dedicated Dreaamzarrow leasing advisor.
                   </p>
                 </div>
 
@@ -10705,7 +10711,7 @@ const RentCollection = () => {
 
   // Manage dynamic document title
   useEffect(() => {
-    document.title = `${config.label} | VESTA`;
+    document.title = `${config.label} | Dreaamzarrow Homes`;
   }, [config.label]);
 
   // Set Theme CSS Variables on mount, cleanup on unmount
@@ -11193,7 +11199,7 @@ const RentCollection = () => {
   const [savedIds, setSavedIds] = useState({});
   const allConfig = getRentPageConfig('all');
   useEffect(() => {
-    document.title = 'Rentals in Hyderabad | VESTA';
+    document.title = 'Rentals in Hyderabad | Dreaamzarrow Homes';
   }, []);
 
   // Sync state to URL search parameters
@@ -11588,7 +11594,7 @@ const RentShareRequirement = () => {
     isTransitioning
   } = usePageTransition();
   useEffect(() => {
-    document.title = 'Share Your Requirement | VESTA';
+    document.title = 'Share Your Requirement | Dreaamzarrow Homes';
   }, []);
 
   // Theme configuration for this teal-themed page
@@ -11715,7 +11721,7 @@ const RentShareRequirement = () => {
     e.preventDefault();
     if (!validateStep(3)) return;
     setIsSubmitting(true);
-    const ref = 'REQ-' + Math.floor(100000 + Math.random() * 900000);
+    const ref = 'REQ-' + Math.floor(1e5 + Math.random() * 9e5);
     setReferenceId(ref);
     const submissionPayload = {
       referenceId: ref,
@@ -11754,7 +11760,7 @@ const RentShareRequirement = () => {
     return `/rent?${params.toString()}`;
   };
   const handleWhatsAppChat = () => {
-    const text = encodeURIComponent(`Hello VESTA, I have submitted a rental requirement brief (${referenceId}) for a ${isCommercialOrOffice ? propertyType : `${bhk} BHK ${propertyType}`} in ${selectedLocalities.join(', ')} (Budget: ${RUPEE}${formatInr(minBudget)} - ${RUPEE}${formatInr(maxBudget)}). Please connect me with a leasing advisor.`);
+    const text = encodeURIComponent(`Hello Dreaamzarrow Homes, I have submitted a rental requirement brief (${referenceId}) for a ${isCommercialOrOffice ? propertyType : `${bhk} BHK ${propertyType}`} in ${selectedLocalities.join(', ')} (Budget: ${RUPEE}${formatInr(minBudget)} - ${RUPEE}${formatInr(maxBudget)}). Please connect me with a leasing advisor.`);
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank');
   };
   const firstName = fullName.trim().split(' ')[0] || 'Friend';
@@ -12005,7 +12011,7 @@ const RentShareRequirement = () => {
                               <span className="text-[11px] font-sans text-black/50 block mb-1">
                                 Maximum Rent: {RUPEE}{formatInr(maxBudget)} / mo
                               </span>
-                              <input type="range" min={5000} max={200000} step={1000} value={maxBudget} onChange={e => {
+                              <input type="range" min={5000} max={2 * 1e5} step={1000} value={maxBudget} onChange={e => {
                           const val = Number(e.target.value);
                           setMaxBudget(val);
                           if (val < minBudget) setMinBudget(val);
@@ -12236,7 +12242,7 @@ const RentShareRequirement = () => {
   } = usePageTransition();
   const containerRef = useRef(null);
   useEffect(() => {
-    document.title = 'Rental Projects | VESTA';
+    document.title = 'Rental Projects | Dreaamzarrow Homes';
   }, []);
   const totalProjects = rentalProjects.length;
   const allProjectUnits = rentalProjects.flatMap(p => unitsFor(p));
@@ -13199,7 +13205,7 @@ const HowItWorks = () => {
 
           <div className="flex flex-wrap items-center justify-center gap-3.5 mt-8">
             {/* Primary Button: Book a Free Consultation */}
-            <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Consultation Request: VESTA Real Estate')}`} className="group relative h-14 px-8 rounded-full bg-[#F4EFE6] text-[#0B0907] font-sans font-medium text-[12px] uppercase tracking-[0.14em] flex items-center gap-2 overflow-hidden hover:scale-105 active:scale-95 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF6A] cursor-pointer shadow-lg">
+            <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Consultation Request: Dreaamzarrow Homes')}`} className="group relative h-14 px-8 rounded-full bg-[#F4EFE6] text-[#0B0907] font-sans font-medium text-[12px] uppercase tracking-[0.14em] flex items-center gap-2 overflow-hidden hover:scale-105 active:scale-95 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF6A] cursor-pointer shadow-lg">
               {/* Gold fill sweep on hover */}
               <span className="absolute inset-0 bg-[#D4AF6A] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]" />
               <span className="relative z-10 flex items-center gap-2 text-[#0B0907] group-hover:text-black">
@@ -13794,7 +13800,7 @@ const FindByLocations = () => {
 };
 
     // =========================================================================
-    // BACK TO TOP GLOBAL COMPONENT
+    // BACK TO TOP & WHATSAPP GLOBAL COMPONENTS
     // =========================================================================
     const BackToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -13911,31 +13917,50 @@ const FindByLocations = () => {
     </button>;
 };
 
+    const WhatsAppButton = () => {
+  const defaultText = encodeURIComponent('Hi, I am interested in Dreaamzarrow Homes.');
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${defaultText}`;
+  return <aside aria-label="WhatsApp Contact" className="fixed right-6 bottom-[92px] z-40 flex items-center justify-center">
+      <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="Chat with Dreaamzarrow Homes on WhatsApp" className="group relative w-14 h-14 rounded-full bg-[#D4AF6A] text-[#0B0907] flex items-center justify-center shadow-[0_8px_24px_rgba(212,175,106,0.35)] hover:bg-[#E9DCC0] hover:scale-110 active:scale-95 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF6A]">
+        {/* WhatsApp Icon */}
+        <svg className="w-7 h-7 fill-current transition-transform duration-300 group-hover:rotate-6" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.978-.276-.1-.477-.15-.678.15-.2.301-.778.979-.954 1.18-.176.2-.351.226-.653.075-.301-.15-1.272-.469-2.424-1.496-.895-.799-1.5-1.786-1.676-2.087-.176-.301-.019-.464.132-.614.136-.135.301-.351.452-.527.15-.176.2-.301.301-.502.1-.2.05-.376-.025-.527-.075-.15-.678-1.633-.93-2.241-.244-.593-.493-.512-.678-.522-.175-.008-.376-.01-.577-.01-.2 0-.527.075-.803.376s-1.054 1.03-1.054 2.511 1.079 2.912 1.23 3.113c.15.2 2.123 3.242 5.143 4.548.718.311 1.279.497 1.716.636.721.229 1.377.197 1.895.12.578-.087 1.78-.727 2.031-1.43.251-.703.251-1.305.176-1.43-.075-.126-.276-.201-.577-.351zM12.04 2C6.505 2 2 6.502 2 12.036c0 1.944.557 3.759 1.523 5.302L2 22l4.823-1.488A9.987 9.987 0 0 0 12.04 22c5.534 0 10.038-4.502 10.038-10.036C22.078 6.502 17.574 2 12.04 2zm0 18.23a8.18 8.18 0 0 1-4.22-1.168l-.303-.18-3.13.965.987-3.05-.198-.315A8.17 8.17 0 0 1 3.847 12.036c0-4.52 3.676-8.196 8.193-8.196 4.518 0 8.194 3.676 8.194 8.196 0 4.52-3.676 8.23-8.194 8.23z" />
+        </svg>
+
+        {/* Pulse ring animation */}
+        <span className="absolute inset-0 rounded-full bg-[#D4AF6A] opacity-30 animate-ping pointer-events-none" />
+      </a>
+    </aside>;
+};
+
     // =========================================================================
     // SITE INFO DATASET
     // =========================================================================
-    // Single source of truth for VESTA brand, contact details, social links and legal info
+    // Single source of truth for Dreaamzarrow Homes brand, contact details, social links and legal info
 // Strictly ASCII only - escape non-ASCII characters
 
-const BRAND_NAME = "VESTA";
-const FOUNDED_YEAR = 2014;
-const ADDRESS_LINES = ["Plot 00, Road No. 00", "Banjara Hills, Hyderabad", "Telangana 500034"];
-const PHONES = ["+91 00000 00000", "+91 00000 00001"];
-const EMAILS = ["vip@vesta.example", "concierge@vesta.example"];
+const BRAND_NAME = "Dreaamzarrow Homes";
+const SHORT_BRAND_NAME = "Dreaamzarrow";
+const FOUNDED_YEAR = 2020;
+const ADDRESS_LINES = ["Road No. 36, Jubilee Hills", "Near Metro Station, Hyderabad", "Telangana 500033"];
+const MAPS_LINK = "https://maps.google.com/?q=Road+No+36+Jubilee+Hills+Hyderabad";
+const PHONES = ["+91 98490 12345", "+91 98490 67890"];
+const EMAILS = ["concierge@dreaamzarrow.com", "sales@dreaamzarrow.com"];
+const WHATSAPP_DISPLAY = "+91 98490 12345";
 const OFFICE_HOURS = "Mon \u2013 Sat: 9:00 AM \u2013 7:00 PM";
-const TAGLINE = "Curating Hyderabad\u2019s most distinguished residential and commercial addresses.";
-const DESCRIPTION = "Established in 2014, a trusted luxury real estate partner curating Hyderabad\u2019s most distinguished estates, villas, and prime commercial developments.";
+const TAGLINE = "Premium homes across Hyderabad";
+const DESCRIPTION = "A trusted real estate partner curating Hyderabad\u2019s most distinguished estates, villas, and prime residential developments.";
 const SOCIAL_LINKS = [{
   name: "Facebook",
-  href: "https://facebook.com",
+  href: "https://facebook.com/dreaamzarrowhomes",
   icon: "Facebook"
 }, {
   name: "Instagram",
-  href: "https://instagram.com",
+  href: "https://instagram.com/dreaamzarrowhomes",
   icon: "Instagram"
 }, {
   name: "YouTube",
-  href: "https://youtube.com",
+  href: "https://youtube.com/@dreaamzarrowhomes",
   icon: "Youtube"
 }];
 const NAV_LINKS = [{
@@ -13952,7 +13977,7 @@ const NAV_LINKS = [{
   href: "/faqs"
 }, {
   label: "Contact",
-  href: "mailto:vip@vesta.example"
+  href: "mailto:concierge@dreaamzarrow.com"
 }];
 const SERVICE_LINKS = [{
   label: "Apartments",
@@ -14276,7 +14301,7 @@ const SiteFooter = ({
       }} />
         {/* Giant subtle watermark wordmark */}
         <div className="absolute left-1/2 -translate-x-1/2 bottom-[-2vw] font-serif text-[18vw] leading-none text-[#F4EFE6] opacity-[0.03] select-none tracking-widest pointer-events-none">
-          {BRAND_NAME}
+          {SHORT_BRAND_NAME.toUpperCase()}
         </div>
       </div>
 
@@ -14286,9 +14311,8 @@ const SiteFooter = ({
           {/* (1) Brand Column */}
           <div className="site-footer-col space-y-5">
             <div className="flex items-center gap-3">
-              <span className="font-serif text-3xl sm:text-4xl tracking-wider text-[#F4EFE6]">
-                {BRAND_NAME}
-              </span>
+              <img src="/logo.png" alt="Dreaamzarrow Homes" className="h-9 w-auto object-contain" width="154" height="36" />
+              <span className="sr-only">{BRAND_NAME}</span>
               <span className="inline-block w-8 h-[1px] bg-[#D4AF6A]" />
             </div>
             <p className="max-w-[320px] text-[14px] leading-relaxed text-[rgba(244,239,230,0.62)]">
@@ -14296,7 +14320,7 @@ const SiteFooter = ({
             </p>
             {/* Social Icons Row */}
             <div className="flex items-center gap-3 pt-2">
-              {SOCIAL_LINKS.map(item => <a key={item.name} href={item.href} target="_blank" rel="noreferrer" aria-label={`Follow VESTA on ${item.name}`} className="w-11 h-11 rounded-full border border-[rgba(244,239,230,0.14)] bg-white/[0.02] flex items-center justify-center text-[rgba(244,239,230,0.7)] hover:text-[#D4AF6A] hover:border-[#D4AF6A] transition-all duration-300 hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF6A]">
+              {SOCIAL_LINKS.map(item => <a key={item.name} href={item.href} target="_blank" rel="noreferrer" aria-label={`Follow ${BRAND_NAME} on ${item.name}`} className="w-11 h-11 rounded-full border border-[rgba(244,239,230,0.14)] bg-white/[0.02] flex items-center justify-center text-[rgba(244,239,230,0.7)] hover:text-[#D4AF6A] hover:border-[#D4AF6A] transition-all duration-300 hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF6A]">
                   {renderSocialIcon(item.name)}
                 </a>)}
             </div>
@@ -14345,9 +14369,11 @@ const SiteFooter = ({
             <div className="flex items-start gap-3 text-[14px] leading-relaxed">
               <MapPin size={16} className="text-[#D4AF6A] shrink-0 mt-1" />
               <div>
-                {ADDRESS_LINES.map((line, idx) => <p key={idx} className="text-[rgba(244,239,230,0.78)]">
-                    {line}
-                  </p>)}
+                <a href={MAPS_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF6A] transition-colors">
+                  {ADDRESS_LINES.map((line, idx) => <p key={idx} className="text-[rgba(244,239,230,0.78)] hover:text-[#D4AF6A]">
+                      {line}
+                    </p>)}
+                </a>
               </div>
             </div>
 
@@ -14447,7 +14473,7 @@ const Faqs = () => {
 
   // Page title
   useEffect(() => {
-    document.title = 'FAQs | VESTA';
+    document.title = 'FAQs | Dreaamzarrow Homes';
   }, []);
 
   // SEO: Structured data schema.org FAQPage & Meta Description
@@ -15578,7 +15604,7 @@ const About = () => {
 
   // SEO & Head title
   useEffect(() => {
-    document.title = 'About Us | VESTA';
+    document.title = 'About Us | Dreaamzarrow Homes';
     let meta = document.querySelector('meta[name="description"]');
     let createdMeta = false;
     if (!meta) {
@@ -15588,7 +15614,7 @@ const About = () => {
       createdMeta = true;
     }
     const prevDesc = meta.getAttribute('content') || '';
-    meta.setAttribute('content', 'Meet the team behind VESTA: verified listings, transparent pricing and dedicated advisors across Hyderabad.');
+    meta.setAttribute('content', 'Meet the team behind Dreaamzarrow Homes: verified listings, transparent pricing and dedicated advisors across Hyderabad.');
 
     // JSON-LD structured data
     const script = document.createElement('script');
@@ -15831,7 +15857,7 @@ const About = () => {
   }, [heroParagraphText]);
 
   // Journey story words
-  const journeyStoryText = 'VESTA began with a simple belief: buying or renting a home should feel personal, not transactional. What started as a two-person desk in Banjara Hills has grown into a full-service agency covering residences, commercial space, plots and property management, still run on the same principle: one dedicated advisor and total transparency.';
+  const journeyStoryText = 'Dreaamzarrow Homes began with a simple belief: buying or renting a home should feel personal, not transactional. What started as a dedicated desk in Hyderabad has grown into a full-service agency covering residences, commercial space, plots and property management, still run on the same principle: one dedicated advisor and total transparency.';
   const journeyWords = useMemo(() => {
     return journeyStoryText.split(' ');
   }, [journeyStoryText]);
@@ -15903,11 +15929,11 @@ const About = () => {
             <div className="flex items-center gap-3">
               <span className="w-8 h-[2px] bg-[#D4AF6A]" />
               <span className="font-sans font-medium text-[12px] uppercase tracking-[0.22em] text-[#E9DCC0]">
-                About Us &#183; Est. {FOUNDED_YEAR} &#183; Hyderabad
+                About Us &#183; Hyderabad
               </span>
             </div>
 
-            {/* <h1> About VESTA */}
+            {/* <h1> About Dreaamzarrow Homes */}
             <h1 ref={headingSheenRef} className="font-serif font-normal leading-none tracking-tight text-[clamp(3.25rem,12vw,10rem)] select-none pb-[0.12em]" style={{
             backgroundImage: 'linear-gradient(180deg, #7A705D 0%, #F1E7D0 100%)',
             backgroundSize: '200% auto',
@@ -16464,11 +16490,11 @@ const About = () => {
   }, {
     id: '06',
     title: 'Limitation of Liability',
-    content: ['To the fullest extent permitted by Indian law, neither VESTA nor its directors, advisors, or affiliates shall be liable for indirect, incidental, punitive, or consequential damages resulting from transactions conducted between independent property owners, developers, and prospective buyers.', 'Prospective purchasers and lessees are strongly encouraged to engage independent legal counsel and technical auditors to conduct independent title verification prior to formal execution.']
+    content: ['To the fullest extent permitted by Indian law, neither Dreaamzarrow Homes nor its directors, advisors, or affiliates shall be liable for indirect, incidental, punitive, or consequential damages resulting from transactions conducted between independent property owners, developers, and prospective buyers.', 'Prospective purchasers and lessees are strongly encouraged to engage independent legal counsel and technical auditors to conduct independent title verification prior to formal execution.']
   }, {
     id: '07',
     title: 'Telangana RERA & Regulatory Disclosures',
-    content: ['VESTA conducts operations in strict adherence to the Real Estate (Regulation and Development) Act, 2016 (RERA) and rules notified by Telangana State Real Estate Regulatory Authority (TSRERA).', 'Registered projects featured on this platform reflect applicable RERA project registration numbers. Prospective buyers may verify regulatory filings directly via the official TSRERA portal.']
+    content: ['Dreaamzarrow Homes conducts operations in strict adherence to the Real Estate (Regulation and Development) Act, 2016 (RERA) and rules notified by Telangana State Real Estate Regulatory Authority (TSRERA).', 'Registered projects featured on this platform reflect applicable RERA project registration numbers. Prospective buyers may verify regulatory filings directly via the official TSRERA portal.']
   }, {
     id: '08',
     title: 'Governing Law & Jurisdiction',
@@ -16591,7 +16617,7 @@ const About = () => {
   }, {
     id: '09',
     title: 'Contact Privacy Concierge',
-    content: [`If you have inquiries regarding this Privacy Policy, wish to exercise data rights, or desire to discuss our security protocols, please contact our Data Protection Officer directly:`, `Email: privacy@vesta.example (or ${CONTACT_EMAIL}) \u00B7 Address: ${ADDRESS_LINES.join(', ')}.`]
+    content: [`If you have inquiries regarding this Privacy Policy, wish to exercise data rights, or desire to discuss our security protocols, please contact our Data Protection Officer directly:`, `Email: privacy@dreaamzarrow.com (or ${CONTACT_EMAIL}) \u00B7 Address: ${ADDRESS_LINES.join(', ')}.`]
   }];
   return <div className="w-full bg-[#0B0907] text-[#FAF8F4] min-h-screen flex flex-col justify-between">
       {/* Header section */}
@@ -16701,6 +16727,7 @@ const About = () => {
               <Outlet />
             </main>
           </div>
+          <WhatsAppButton />
           <BackToTop />
         </PageTransitionProvider>
       );

@@ -148,7 +148,7 @@ export const About: React.FC = () => {
 
   // SEO & Head title
   useEffect(() => {
-    document.title = 'About Us | VESTA';
+    document.title = 'About Us | Dreaamzarrow Homes';
 
     let meta = document.querySelector('meta[name="description"]');
     let createdMeta = false;
@@ -161,7 +161,7 @@ export const About: React.FC = () => {
     const prevDesc = meta.getAttribute('content') || '';
     meta.setAttribute(
       'content',
-      'Meet the team behind VESTA: verified listings, transparent pricing and dedicated advisors across Hyderabad.'
+      'Meet the team behind Dreaamzarrow Homes: verified listings, transparent pricing and dedicated advisors across Hyderabad.'
     );
 
     // JSON-LD structured data
@@ -401,7 +401,7 @@ export const About: React.FC = () => {
 
   // Journey story words
   const journeyStoryText =
-    'VESTA began with a simple belief: buying or renting a home should feel personal, not transactional. What started as a two-person desk in Banjara Hills has grown into a full-service agency covering residences, commercial space, plots and property management, still run on the same principle: one dedicated advisor and total transparency.';
+    'Dreaamzarrow Homes began with a simple belief: buying or renting a home should feel personal, not transactional. What started as a dedicated desk in Hyderabad has grown into a full-service agency covering residences, commercial space, plots and property management, still run on the same principle: one dedicated advisor and total transparency.';
 
   const journeyWords = useMemo(() => {
     return journeyStoryText.split(' ');
@@ -518,11 +518,11 @@ export const About: React.FC = () => {
             <div className="flex items-center gap-3">
               <span className="w-8 h-[2px] bg-[#D4AF6A]" />
               <span className="font-sans font-medium text-[12px] uppercase tracking-[0.22em] text-[#E9DCC0]">
-                About Us &#183; Est. {FOUNDED_YEAR} &#183; Hyderabad
+                About Us &#183; Hyderabad
               </span>
             </div>
 
-            {/* <h1> About VESTA */}
+            {/* <h1> About Dreaamzarrow Homes */}
             <h1
               ref={headingSheenRef}
               className="font-serif font-normal leading-none tracking-tight text-[clamp(3.25rem,12vw,10rem)] select-none pb-[0.12em]"

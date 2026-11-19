@@ -768,7 +768,7 @@ export const RENT_PAGE_CONFIGS: Record<string, RentPageConfig> = {
     modules: [
       {
         kind: 'checklist',
-        title: 'Why share your requirement with VESTA',
+        title: 'Why share your requirement with Dreaamzarrow Homes',
         items: [
           'Curated shortlists matched to your specific criteria',
           'Verified properties with genuine photographs and video tours',

@@ -6,4 +6,6 @@ dist
 Thumbs.db
 *.log
 .netlify
+WEBSITE 2/
+public/products/
 

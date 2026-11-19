@@ -872,6 +872,9 @@ async function main() {
   const backToTopTs = fs.readFileSync('src/components/BackToTop.tsx', 'utf8');
   const backToTopJs = transpileTsx(backToTopTs, 'BackToTop.tsx');
 
+  const whatsAppBtnTs = fs.readFileSync('src/components/WhatsAppButton.tsx', 'utf8');
+  const whatsAppBtnJs = transpileTsx(whatsAppBtnTs, 'WhatsAppButton.tsx');
+
   // 9g. Transpile Site Info dataset, Terms and Privacy pages
   const siteInfoTs = fs.readFileSync('src/data/siteInfo.ts', 'utf8');
   const siteInfoJs = transpileTsx(siteInfoTs, 'siteInfo.ts');
@@ -949,9 +952,11 @@ async function main() {
     ${findByLocationsJs}
 
     // =========================================================================
-    // BACK TO TOP GLOBAL COMPONENT
+    // BACK TO TOP & WHATSAPP GLOBAL COMPONENTS
     // =========================================================================
     ${backToTopJs}
+
+    ${whatsAppBtnJs}
 
     // =========================================================================
     // SITE INFO DATASET
@@ -1028,27 +1033,33 @@ async function main() {
     console.log('Added terms and privacy routes to App');
   }
 
-  // Update top contact declarations to siteInfo placeholders
+  // Update top contact declarations
   indexHtml = indexHtml.replace(
-    'const CONTACT_PHONE = "+91 91000 00000";',
-    'const CONTACT_PHONE = "+91 00000 00000";'
+    /const CONTACT_PHONE = [^;]+;/g,
+    'const CONTACT_PHONE = "+91 98490 12345";'
   );
   indexHtml = indexHtml.replace(
-    'const CONTACT_EMAIL = "advisory@vesta.in";',
-    'const CONTACT_EMAIL = "vip@vesta.example";'
+    /const CONTACT_EMAIL = [^;]+;/g,
+    'const CONTACT_EMAIL = "concierge@dreaamzarrow.com";'
   );
   indexHtml = indexHtml.replace(
-    'const WHATSAPP_NUMBER = "91XXXXXXXXXX";',
-    'const WHATSAPP_NUMBER = "+91 00000 00000";'
+    /const WHATSAPP_NUMBER = [^;]+;/g,
+    'const WHATSAPP_NUMBER = "919849012345";'
   );
 
-  // Ensure BackToTop is rendered in Layout
+  // Ensure WhatsAppButton & BackToTop are rendered in Layout
+  if (!indexHtml.includes('<WhatsAppButton />')) {
+    indexHtml = indexHtml.replace(
+      '<BackToTop />',
+      '<WhatsAppButton />\n          <BackToTop />'
+    );
+  }
   if (!indexHtml.includes('<BackToTop />')) {
     indexHtml = indexHtml.replace(
       '</div>\n        </PageTransitionProvider>',
-      '</div>\n          <BackToTop />\n        </PageTransitionProvider>'
+      '</div>\n          <WhatsAppButton />\n          <BackToTop />\n        </PageTransitionProvider>'
     );
-    console.log('Added BackToTop to Layout');
+    console.log('Added BackToTop and WhatsAppButton to Layout');
   }
 
   // 11. Validate syntax of the entire Babel block

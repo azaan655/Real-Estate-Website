@@ -16,7 +16,7 @@ export const RentProjects: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    document.title = 'Rental Projects | VESTA';
+    document.title = 'Rental Projects | Dreaamzarrow Homes';
   }, []);
 
   const totalProjects = rentalProjects.length;

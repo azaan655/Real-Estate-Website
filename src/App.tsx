@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import ScrollManager from './components/ScrollManager';
 import { PageTransitionProvider } from './components/PageTransition';
 import BackToTop from './components/BackToTop';
+import WhatsAppButton from './components/WhatsAppButton';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 
@@ -30,6 +31,7 @@ const Layout: React.FC = () => {
           <Outlet />
         </main>
       </div>
+      <WhatsAppButton />
       <BackToTop />
     </PageTransitionProvider>
   );

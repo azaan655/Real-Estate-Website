@@ -3,8 +3,7 @@ import { X, Check, MessageCircle, Calendar, ShieldCheck, Heart } from 'lucide-re
 import gsap from 'gsap';
 import { Rental, deposit, moveInCost, rentalViews, RentalView } from '../data/rentals';
 import { RUPEE, DOT, formatInr } from '../lib/money';
-
-const WHATSAPP_NUMBER = '91XXXXXXXXXX';
+import { WHATSAPP_NUMBER, BRAND_NAME } from '../data/siteInfo';
 
 interface RentDetailProps {
   rental: Rental;
@@ -174,7 +173,7 @@ export const RentDetail: React.FC<RentDetailProps> = ({
 
   const handleWhatsApp = () => {
     const text = encodeURIComponent(
-      `Hello VESTA, I am interested in viewing the rental property "${rental.name.replace('\n', ' ')}" in ${rental.location} (${RUPEE}${formatInr(rental.rent)}/month). Please share more details.`
+      `Hello ${BRAND_NAME}, I am interested in viewing the rental property "${rental.name.replace('\n', ' ')}" in ${rental.location} (${RUPEE}${formatInr(rental.rent)}/month). Please share more details.`
     );
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank');
   };
@@ -512,7 +511,7 @@ export const RentDetail: React.FC<RentDetailProps> = ({
                   </span>
                   <h3 className="font-serif text-2xl text-white">Schedule a Private Visit</h3>
                   <p className="font-sans text-xs opacity-60 mt-1">
-                    Accompanied by a dedicated VESTA leasing advisor.
+                    Accompanied by a dedicated Dreaamzarrow leasing advisor.
                   </p>
                 </div>
 

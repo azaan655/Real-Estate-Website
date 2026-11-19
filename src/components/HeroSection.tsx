@@ -2,6 +2,8 @@ import React from 'react';
 import FadeIn from './FadeIn';
 import AnimatedHeading from './AnimatedHeading';
 import SearchCard from './SearchCard';
+import { TransitionLink } from './PageTransition';
+import { WHATSAPP_NUMBER } from '../data/siteInfo';
 
 const VIDEO_URL =
   'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260403_050628_c4e32401-fab4-4a27-b7a8-6e9291cd5959.mp4';
@@ -56,18 +58,21 @@ export const HeroSection: React.FC = () => {
             {/* Buttons Row */}
             <FadeIn delay={1300} duration={1000} y={12} className="w-full sm:w-auto">
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 font-sans w-full sm:w-auto">
-                <button
-                  type="button"
-                  className="w-full sm:w-auto min-h-[44px] bg-white text-black px-6 sm:px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center cursor-pointer"
+                <TransitionLink
+                  to="/buy"
+                  transitionLabel="Properties"
+                  className="w-full sm:w-auto min-h-[44px] bg-white text-black px-6 sm:px-8 py-3 rounded-lg font-medium hover:bg-[#D4AF6A] hover:text-black transition-colors duration-200 flex items-center justify-center cursor-pointer text-center"
                 >
                   Browse Properties
-                </button>
-                <button
-                  type="button"
-                  className="w-full sm:w-auto min-h-[44px] liquid-glass border border-white/20 text-white px-6 sm:px-8 py-3 rounded-lg font-medium hover:bg-white hover:text-black transition-colors duration-200 flex items-center justify-center cursor-pointer"
+                </TransitionLink>
+                <a
+                  href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi, I am interested in speaking with an advisor at Dreaamzarrow Homes.')}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto min-h-[44px] liquid-glass border border-white/20 text-white px-6 sm:px-8 py-3 rounded-lg font-medium hover:bg-white hover:text-black transition-colors duration-200 flex items-center justify-center cursor-pointer text-center"
                 >
                   Talk to an Advisor
-                </button>
+                </a>
               </div>
             </FadeIn>
           </div>

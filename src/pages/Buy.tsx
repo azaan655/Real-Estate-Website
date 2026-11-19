@@ -22,7 +22,7 @@ export const Buy: React.FC = () => {
   const [savedIds, setSavedIds] = useState<Record<string | number, boolean>>({});
 
   useEffect(() => {
-    document.title = 'Buy Luxury Real Estate in Hyderabad | VESTA';
+    document.title = 'Buy Luxury Real Estate in Hyderabad | Dreaamzarrow Homes';
   }, []);
 
   // Update URL search query params on filter change

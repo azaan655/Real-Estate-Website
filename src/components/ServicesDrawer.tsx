@@ -97,7 +97,7 @@ export const ServicesDrawer: React.FC<ServicesDrawerProps> = ({ isOpen, onClose 
           <div className="flex items-center gap-3">
             <div className="w-6 h-[2px] rounded-full bg-[#D4AF6A]" />
             <span className="font-sans text-xs font-semibold uppercase tracking-[0.28em] text-[#0C0C0C]">
-              VESTA SERVICES
+              DREAAMZARROW SERVICES
             </span>
           </div>
 

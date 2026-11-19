@@ -51,7 +51,7 @@ export const BuyCategory: React.FC = () => {
 
   // Manage dynamic document title
   useEffect(() => {
-    document.title = `${config.label} | VESTA`;
+    document.title = `${config.label} | Dreaamzarrow Homes`;
   }, [config.label]);
 
   // Set Theme CSS Variables on mount, cleanup on unmount
@@ -815,7 +815,7 @@ export const BuyCategory: React.FC = () => {
             <button
               type="button"
               onClick={() => {
-                const mail = `mailto:advisory@vesta.in?subject=Enquiry%20regarding%20${encodeURIComponent(config.label)}`;
+                const mail = `mailto:concierge@dreaamzarrow.com?subject=Enquiry%20regarding%20${encodeURIComponent(config.label)}`;
                 window.location.href = mail;
               }}
               className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-white text-black font-sans text-xs uppercase tracking-[0.2em] font-medium hover:bg-[#D4AF6A] hover:text-white transition-all duration-300 shadow-xl cursor-pointer"

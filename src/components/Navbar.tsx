@@ -5,6 +5,7 @@ import gsap from 'gsap';
 import { TransitionLink, usePageTransition } from './PageTransition';
 import { BUY_TAXONOMY_GROUPS, countFor as buyCountFor } from '../data/buyTaxonomy';
 import { RENT_TAXONOMY_GROUPS, countForRent } from '../data/rentTaxonomy';
+import { WHATSAPP_NUMBER } from '../data/siteInfo';
 
 interface NavItem {
   label: string;
@@ -382,9 +383,14 @@ export const Navbar: React.FC = () => {
               to="/"
               className="flex items-center gap-2 group focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded"
             >
-              <span className="font-sans text-xl font-medium tracking-[0.22em] text-white uppercase">
-                VESTA
-              </span>
+              <img
+                src="/logo.png"
+                alt="Dreaamzarrow Homes"
+                className="h-8 w-auto object-contain"
+                width="137"
+                height="32"
+              />
+              <span className="sr-only">Dreaamzarrow Homes</span>
             </TransitionLink>
 
             {/* Middle: Desktop Navigation Links */}
@@ -493,12 +499,14 @@ export const Navbar: React.FC = () => {
 
             {/* Right: CTA Button and Mobile Hamburger */}
             <div className="flex items-center gap-3">
-              <button
-                type="button"
-                className="hidden sm:inline-flex bg-white text-black px-5 sm:px-6 py-2 rounded-lg text-xs sm:text-sm font-medium font-sans hover:bg-gray-100 transition-colors duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white min-h-[44px] items-center justify-center"
+              <a
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi, I am interested in booking a viewing with Dreaamzarrow Homes.')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden sm:inline-flex bg-white text-black px-5 sm:px-6 py-2 rounded-lg text-xs sm:text-sm font-medium font-sans hover:bg-[#D4AF6A] hover:text-black transition-colors duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white min-h-[44px] items-center justify-center"
               >
                 Book a Viewing
-              </button>
+              </a>
 
               {/* Mobile / Tablet Hamburger Button */}
               <button
@@ -709,9 +717,16 @@ export const Navbar: React.FC = () => {
         aria-label="Mobile Navigation"
       >
         <div className="flex items-center justify-between">
-          <span className="font-sans text-lg font-medium uppercase text-white tracking-[0.28em]">
-            VESTA
-          </span>
+          <div className="flex items-center gap-2">
+            <img
+              src="/logo.png"
+              alt="Dreaamzarrow Homes"
+              className="h-7 w-auto object-contain"
+              width="120"
+              height="28"
+            />
+            <span className="sr-only">Dreaamzarrow Homes</span>
+          </div>
 
           <button
             ref={closeBtnRef}
@@ -903,15 +918,17 @@ export const Navbar: React.FC = () => {
         </div>
 
         <div className="pt-6 border-t border-white/10 flex flex-col gap-4">
-          <button
-            type="button"
-            className="w-full min-h-[44px] py-3 rounded-lg bg-[#F4EFE6] text-[#0C0C0C] font-sans font-medium text-sm hover:bg-[#D4AF6A] transition-colors duration-200 cursor-pointer flex items-center justify-center"
+          <a
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi, I am interested in booking a private viewing with Dreaamzarrow Homes.')}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full min-h-[44px] py-3 rounded-lg bg-[#F4EFE6] text-[#0C0C0C] font-sans font-medium text-sm hover:bg-[#D4AF6A] transition-colors duration-200 cursor-pointer flex items-center justify-center text-center"
           >
             Book a Private Viewing
-          </button>
+          </a>
           <div className="flex items-center justify-between text-xs text-white/60 font-sans">
             <span>Hyderabad, Telangana</span>
-            <span className="text-[#D4AF6A]">VESTA Agency</span>
+            <span className="text-[#D4AF6A]">Dreaamzarrow Homes</span>
           </div>
         </div>
       </div>

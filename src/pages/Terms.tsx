@@ -53,7 +53,7 @@ export const Terms: React.FC = () => {
       id: '06',
       title: 'Limitation of Liability',
       content: [
-        'To the fullest extent permitted by Indian law, neither VESTA nor its directors, advisors, or affiliates shall be liable for indirect, incidental, punitive, or consequential damages resulting from transactions conducted between independent property owners, developers, and prospective buyers.',
+        'To the fullest extent permitted by Indian law, neither Dreaamzarrow Homes nor its directors, advisors, or affiliates shall be liable for indirect, incidental, punitive, or consequential damages resulting from transactions conducted between independent property owners, developers, and prospective buyers.',
         'Prospective purchasers and lessees are strongly encouraged to engage independent legal counsel and technical auditors to conduct independent title verification prior to formal execution.',
       ],
     },
@@ -61,7 +61,7 @@ export const Terms: React.FC = () => {
       id: '07',
       title: 'Telangana RERA & Regulatory Disclosures',
       content: [
-        'VESTA conducts operations in strict adherence to the Real Estate (Regulation and Development) Act, 2016 (RERA) and rules notified by Telangana State Real Estate Regulatory Authority (TSRERA).',
+        'Dreaamzarrow Homes conducts operations in strict adherence to the Real Estate (Regulation and Development) Act, 2016 (RERA) and rules notified by Telangana State Real Estate Regulatory Authority (TSRERA).',
         'Registered projects featured on this platform reflect applicable RERA project registration numbers. Prospective buyers may verify regulatory filings directly via the official TSRERA portal.',
       ],
     },
